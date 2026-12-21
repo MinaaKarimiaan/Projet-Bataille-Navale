@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<grille xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/grille.xsd">
+  <bateau id="B1" type="porte-avions">
+    <case col="A" ligne="1"/>
+    <case col="A" ligne="1"/>
+    <case col="C" ligne="1"/>
+    <case col="D" ligne="1"/>
+    <case col="E" ligne="1"/>
+    <case col="F" ligne="1"/>
+  </bateau>
+  <bateau id="B2" type="contre-torpilleur">
+    <case col="H" ligne="1"/>
+    <case col="I" ligne="1"/>
+    <case col="J" ligne="1"/>
+  </bateau>
+  <bateau id="B3" type="croiseur">
+    <case col="A" ligne="3"/>
+    <case col="B" ligne="3"/>
+    <case col="C" ligne="3"/>
+    <case col="D" ligne="3"/>
+  </bateau>
+  <bateau id="B4" type="croiseur">
+    <case col="F" ligne="3"/>
+    <case col="G" ligne="3"/>
+    <case col="H" ligne="3"/>
+    <case col="I" ligne="3"/>
+  </bateau>
+  <bateau id="B5" type="contre-torpilleur">
+    <case col="A" ligne="5"/>
+    <case col="B" ligne="5"/>
+    <case col="C" ligne="5"/>
+  </bateau>
+  <bateau id="B6" type="contre-torpilleur">
+    <case col="E" ligne="5"/>
+    <case col="F" ligne="5"/>
+    <case col="G" ligne="5"/>
+  </bateau>
+  <bateau id="B7" type="sous-marin">
+    <case col="I" ligne="5"/>
+    <case col="J" ligne="5"/>
+  </bateau>
+  <bateau id="B8" type="sous-marin">
+    <case col="A" ligne="7"/>
+    <case col="B" ligne="7"/>
+  </bateau>
+  <bateau id="B9" type="sous-marin">
+    <case col="D" ligne="7"/>
+    <case col="E" ligne="7"/>
+  </bateau>
+  <bateau id="B10" type="sous-marin">
+    <case col="G" ligne="7"/>
+    <case col="H" ligne="7"/>
+  </bateau>
+</grille>

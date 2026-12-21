@@ -1,0 +1,51 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="Position">
+    <xs:attribute name="col" use="required">
+      <xs:simpleType>
+        <xs:restriction base="xs:string">
+          <xs:pattern value="[A-J]"/>
+        </xs:restriction>
+      </xs:simpleType>
+    </xs:attribute>
+    <xs:attribute name="ligne" use="required">
+      <xs:simpleType>
+        <xs:restriction base="xs:positiveInteger">
+          <xs:maxInclusive value="10"/>
+        </xs:restriction>
+      </xs:simpleType>
+    </xs:attribute>
+  </xs:complexType>
+
+  <xs:complexType name="Navire">
+    <xs:sequence>
+      <xs:element name="case" type="Position" maxOccurs="100"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:ID" use="required"/>
+    <xs:attribute name="type" use="required">
+      <xs:simpleType>
+        <xs:restriction base="xs:string">
+          <xs:enumeration value="porte-avions"/>
+          <xs:enumeration value="croiseur"/>
+          <xs:enumeration value="contre-torpilleur"/>
+          <xs:enumeration value="sous-marin"/>
+        </xs:restriction>
+      </xs:simpleType>
+    </xs:attribute>
+  </xs:complexType>
+
+  <!-- La composition de la flotte et les contacts sont contrôlés en XSLT. -->
+  <xs:element name="grille">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="bateau" type="Navire" minOccurs="0" maxOccurs="unbounded">
+          <xs:unique name="caseUniqueParBateau">
+            <xs:selector xpath="case"/>
+            <xs:field xpath="@col"/>
+            <xs:field xpath="@ligne"/>
+          </xs:unique>
+        </xs:element>
+        <xs:element name="tir" type="Position" minOccurs="0" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
