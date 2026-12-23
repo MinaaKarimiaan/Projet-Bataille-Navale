@@ -7,7 +7,7 @@
         </xs:restriction>
       </xs:simpleType>
     </xs:attribute>
-    <xs:attribute name="ligne" use="required">
+    <xs:attribute name="lig" use="required">
       <xs:simpleType>
         <xs:restriction base="xs:positiveInteger">
           <xs:maxInclusive value="10"/>
@@ -41,10 +41,16 @@
           <xs:unique name="caseUniqueParBateau">
             <xs:selector xpath="case"/>
             <xs:field xpath="@col"/>
-            <xs:field xpath="@ligne"/>
+            <xs:field xpath="@lig"/>
           </xs:unique>
         </xs:element>
-        <xs:element name="tir" type="Position" minOccurs="0" maxOccurs="unbounded"/>
+        <xs:element name="tirs">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tir" type="Position" minOccurs="0" maxOccurs="unbounded"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
       </xs:sequence>
     </xs:complexType>
   </xs:element>

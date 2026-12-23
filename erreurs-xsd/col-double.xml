@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<grille xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/grille.xsd">
+  <bateau id="B1" type="porte-avions">
+    <case col="AA" lig="1"/>
+    <case col="B" lig="1"/>
+    <case col="C" lig="1"/>
+    <case col="D" lig="1"/>
+    <case col="E" lig="1"/>
+    <case col="F" lig="1"/>
+  </bateau>
+  <tirs/>
+</grille>
